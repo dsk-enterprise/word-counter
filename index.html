@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Word Counter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <h1>Word Counter</h1>
+      <div class="title-line"></div>
+      <p class="subtitle">
+        Count words, characters, sentences, and paragraphs instantly
+      </p>
+    </section>
+
+    <section class="counter-card">
+      <div class="top-row">
+        <div class="label-wrap">
+          <span class="label-icon">📄</span>
+          <label for="textInput">Your Text</label>
+        </div>
+
+        <span id="wordLimit" class="word-limit">0 / 3000 words</span>
+      </div>
+
+      <textarea
+        id="textInput"
+        placeholder="Start typing or paste your text here..."
+        maxlength="25000"
+      ></textarea>
+
+      <p id="limitMessage" class="limit-message"></p>
+
+      <div class="button-row">
+        <button id="clearBtn" class="btn secondary">🗑️ Clear Text</button>
+        <button id="copyBtn" class="btn primary">📋 Copy Text</button>
+      </div>
+
+      <p class="helper-text">Live statistics update as you type</p>
+      <p id="copyMessage" class="copy-message"></p>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat-card blue">
+        <div class="stat-icon">Aa</div>
+        <div>
+          <p>Words</p>
+          <h2 id="wordCount">0</h2>
+        </div>
+      </div>
+
+      <div class="stat-card purple">
+        <div class="stat-icon">T</div>
+        <div>
+          <p>Characters</p>
+          <h2 id="charCount">0</h2>
+        </div>
+      </div>
+
+      <div class="stat-card teal">
+        <div class="stat-icon">T</div>
+        <div>
+          <p>Characters No Spaces</p>
+          <h2 id="charNoSpacesCount">0</h2>
+        </div>
+      </div>
+
+      <div class="stat-card orange">
+        <div class="stat-icon">💬</div>
+        <div>
+          <p>Sentences</p>
+          <h2 id="sentenceCount">0</h2>
+        </div>
+      </div>
+
+      <div class="stat-card green">
+        <div class="stat-icon">¶</div>
+        <div>
+          <p>Paragraphs</p>
+          <h2 id="paragraphCount">0</h2>
+        </div>
+      </div>
+
+      <div class="stat-card blue wide">
+        <div class="stat-icon">📖</div>
+        <div>
+          <p>Reading Time</p>
+          <h2 id="readingTime">0 min</h2>
+        </div>
+      </div>
+
+      <div class="stat-card purple wide">
+        <div class="stat-icon">🎙️</div>
+        <div>
+          <p>Speaking Time</p>
+          <h2 id="speakingTime">0 min</h2>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
